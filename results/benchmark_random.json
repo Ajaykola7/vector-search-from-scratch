@@ -1,0 +1,270 @@
+{
+ "vectors": 100000,
+ "dimensions": 128,
+ "queries": 1000,
+ "k": 10,
+ "indexes": {
+  "exact": {
+   "build_seconds": 0.0,
+   "bytes_per_vector": 512,
+   "points": [
+    {
+     "recall": 1.0,
+     "distances": 100000.0,
+     "queries_per_second": 886.5630400069257
+    }
+   ]
+  },
+  "inverted file": {
+   "build_seconds": 2.7383689580000237,
+   "bytes_per_vector": 520,
+   "points": [
+    {
+     "probes": 1,
+     "recall": 0.0361,
+     "distances": 633.531,
+     "queries_per_second": 19842.730092986312
+    },
+    {
+     "probes": 2,
+     "recall": 0.0592,
+     "distances": 950.609,
+     "queries_per_second": 16072.153167235414
+    },
+    {
+     "probes": 4,
+     "recall": 0.0979,
+     "distances": 1585.203,
+     "queries_per_second": 11075.525938510396
+    },
+    {
+     "probes": 8,
+     "recall": 0.16060000000000002,
+     "distances": 2853.367,
+     "queries_per_second": 7259.119722847253
+    },
+    {
+     "probes": 16,
+     "recall": 0.25510000000000005,
+     "distances": 5389.505,
+     "queries_per_second": 4273.763767673578
+    },
+    {
+     "probes": 32,
+     "recall": 0.3991,
+     "distances": 10460.702,
+     "queries_per_second": 2333.0918241107684
+    },
+    {
+     "probes": 64,
+     "recall": 0.5875,
+     "distances": 20603.581,
+     "queries_per_second": 1208.377986676119
+    }
+   ]
+  },
+  "inverted file + 8-byte codes": {
+   "build_seconds": 9.051073792000011,
+   "bytes_per_vector": 16,
+   "points": [
+    {
+     "probes": 1,
+     "rerank": 0,
+     "recall": 0.023,
+     "distances": 633.531,
+     "queries_per_second": 10566.966129556162
+    },
+    {
+     "probes": 4,
+     "rerank": 0,
+     "recall": 0.0359,
+     "distances": 1585.203,
+     "queries_per_second": 3656.477587163349
+    },
+    {
+     "probes": 16,
+     "rerank": 0,
+     "recall": 0.0535,
+     "distances": 5389.505,
+     "queries_per_second": 1024.2066982181825
+    },
+    {
+     "probes": 64,
+     "rerank": 0,
+     "recall": 0.0726,
+     "distances": 20603.581,
+     "queries_per_second": 264.32888330644863
+    }
+   ]
+  },
+  "inverted file + 16-byte codes": {
+   "build_seconds": 14.235086292000005,
+   "bytes_per_vector": 24,
+   "points": [
+    {
+     "probes": 1,
+     "rerank": 0,
+     "recall": 0.0318,
+     "distances": 633.531,
+     "queries_per_second": 7302.341587106698
+    },
+    {
+     "probes": 4,
+     "rerank": 0,
+     "recall": 0.06830000000000001,
+     "distances": 1585.203,
+     "queries_per_second": 2267.3018512804647
+    },
+    {
+     "probes": 16,
+     "rerank": 0,
+     "recall": 0.11900000000000001,
+     "distances": 5389.505,
+     "queries_per_second": 609.528608104557
+    },
+    {
+     "probes": 64,
+     "rerank": 0,
+     "recall": 0.17310000000000003,
+     "distances": 20603.581,
+     "queries_per_second": 155.18230230907105
+    }
+   ]
+  },
+  "inverted file + 32-byte codes": {
+   "build_seconds": 24.339270124999985,
+   "bytes_per_vector": 40,
+   "points": [
+    {
+     "probes": 1,
+     "rerank": 0,
+     "recall": 0.035800000000000005,
+     "distances": 633.531,
+     "queries_per_second": 5045.828739526055
+    },
+    {
+     "probes": 4,
+     "rerank": 0,
+     "recall": 0.0918,
+     "distances": 1585.203,
+     "queries_per_second": 1453.2853240526206
+    },
+    {
+     "probes": 16,
+     "rerank": 0,
+     "recall": 0.2013,
+     "distances": 5389.505,
+     "queries_per_second": 379.14040885373583
+    },
+    {
+     "probes": 64,
+     "rerank": 0,
+     "recall": 0.3451,
+     "distances": 20603.581,
+     "queries_per_second": 95.82850874444372
+    }
+   ]
+  },
+  "inverted file + 16-byte codes, reranked": {
+   "build_seconds": 14.23529362499994,
+   "bytes_per_vector": 536,
+   "points": [
+    {
+     "probes": 1,
+     "rerank": 100,
+     "recall": 0.0361,
+     "distances": 733.531,
+     "queries_per_second": 5765.436103322335
+    },
+    {
+     "probes": 2,
+     "rerank": 100,
+     "recall": 0.059,
+     "distances": 1050.609,
+     "queries_per_second": 3645.017238653895
+    },
+    {
+     "probes": 4,
+     "rerank": 100,
+     "recall": 0.0964,
+     "distances": 1685.203,
+     "queries_per_second": 2097.69838058395
+    },
+    {
+     "probes": 8,
+     "rerank": 100,
+     "recall": 0.15300000000000002,
+     "distances": 2953.367,
+     "queries_per_second": 1146.4777733862543
+    },
+    {
+     "probes": 16,
+     "rerank": 100,
+     "recall": 0.23020000000000002,
+     "distances": 5489.505,
+     "queries_per_second": 595.5242925152647
+    },
+    {
+     "probes": 32,
+     "rerank": 100,
+     "recall": 0.3311,
+     "distances": 10560.702,
+     "queries_per_second": 304.8062497168691
+    },
+    {
+     "probes": 64,
+     "rerank": 100,
+     "recall": 0.43470000000000003,
+     "distances": 20703.581,
+     "queries_per_second": 154.42697844415622
+    }
+   ]
+  },
+  "HNSW": {
+   "build_seconds": 409.414629667,
+   "bytes_per_vector": 616.50824,
+   "points": [
+    {
+     "ef": 10,
+     "recall": 0.044,
+     "distances": 454.549,
+     "queries_per_second": 2624.6268495829136
+    },
+    {
+     "ef": 20,
+     "recall": 0.079,
+     "distances": 770.099,
+     "queries_per_second": 1565.48491988098
+    },
+    {
+     "ef": 40,
+     "recall": 0.14100000000000004,
+     "distances": 1367.243,
+     "queries_per_second": 879.2458742602971
+    },
+    {
+     "ef": 80,
+     "recall": 0.24450000000000002,
+     "distances": 2431.776,
+     "queries_per_second": 489.9316495914603
+    },
+    {
+     "ef": 160,
+     "recall": 0.39570000000000005,
+     "distances": 4363.571,
+     "queries_per_second": 268.10104895937343
+    },
+    {
+     "ef": 320,
+     "recall": 0.5855,
+     "distances": 7826.662,
+     "queries_per_second": 143.1109962088812
+    }
+   ],
+   "links_per_vector": 26.12706,
+   "layers": 5,
+   "distances_per_insertion": 6698.7795
+  }
+ },
+ "nearest_over_typical_distance": 0.7905570268630981
+}
