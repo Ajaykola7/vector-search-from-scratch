@@ -62,7 +62,7 @@ query (which carries over to any hardware), how long that takes here, and how ma
 2. **Inverted file (IVF).** k-means splits the vectors into 316 clusters (the square root of their number). A query
    is compared with the 316 cluster centres and then only with the vectors in the nearest few clusters. k-means is
    started from spread-out centres (k-means++), because random starts often leave two centres in one group.
-3. **Product quantization (PQ;** Jegou et al., 2011**).** Each vector is cut into 8, 16 or 32 pieces, and each piece
+3. **Product quantization (PQ)** (Jegou et al., 2011). Each vector is cut into 8, 16 or 32 pieces, and each piece
    is replaced by the nearest of 256 learned pieces, so a vector of 512 bytes becomes 8 to 32 bytes. The distance
    from a query to a compressed vector is a sum of numbers looked up in a table that is computed once per query.
    Here the codes are stored inside an inverted file, and encode each vector's difference from its cluster centre.
